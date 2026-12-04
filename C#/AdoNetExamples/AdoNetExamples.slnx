@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CUDDDisconnectedApp/CUDDDisconnectedApp.csproj" />
+  <Project Path="DisconnectedApp/DisconnectedApp.csproj" />
+</Solution>

@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA36C2D-4726-925D-E671-CCA7AEC88AA0}|CUDDDisconnectedApp\\CUDDDisconnectedApp.csproj|c:\\users\\harsh\\downloads\\bajaj assignments\\mvc\\adonetexamples\\cudddisconnectedapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA36C2D-4726-925D-E671-CCA7AEC88AA0}|CUDDDisconnectedApp\\CUDDDisconnectedApp.csproj|solutionrelative:cudddisconnectedapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA36C2D-4726-925D-E671-CCA7AEC88AA0}|CUDDDisconnectedApp\\CUDDDisconnectedApp.csproj|c:\\users\\harsh\\downloads\\bajaj assignments\\mvc\\adonetexamples\\cudddisconnectedapp\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA36C2D-4726-925D-E671-CCA7AEC88AA0}|CUDDDisconnectedApp\\CUDDDisconnectedApp.csproj|solutionrelative:cudddisconnectedapp\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA36C2D-4726-925D-E671-CCA7AEC88AA0}|CUDDDisconnectedApp\\CUDDDisconnectedApp.csproj|c:\\users\\harsh\\downloads\\bajaj assignments\\mvc\\adonetexamples\\cudddisconnectedapp\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA36C2D-4726-925D-E671-CCA7AEC88AA0}|CUDDDisconnectedApp\\CUDDDisconnectedApp.csproj|solutionrelative:cudddisconnectedapp\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA36C2D-4726-925D-E671-CCA7AEC88AA0}|CUDDDisconnectedApp\\CUDDDisconnectedApp.csproj|c:\\users\\harsh\\downloads\\bajaj assignments\\mvc\\adonetexamples\\cudddisconnectedapp\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA36C2D-4726-925D-E671-CCA7AEC88AA0}|CUDDDisconnectedApp\\CUDDDisconnectedApp.csproj|solutionrelative:cudddisconnectedapp\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88988759-30AF-F13E-3118-345E86B29D81}|DisconnectedApp\\DisconnectedApp.csproj|c:\\users\\harsh\\downloads\\bajaj assignments\\mvc\\adonetexamples\\disconnectedapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88988759-30AF-F13E-3118-345E86B29D81}|DisconnectedApp\\DisconnectedApp.csproj|solutionrelative:disconnectedapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA36C2D-4726-925D-E671-CCA7AEC88AA0}|CUDDDisconnectedApp\\CUDDDisconnectedApp.csproj|c:\\users\\harsh\\downloads\\bajaj assignments\\mvc\\adonetexamples\\cudddisconnectedapp\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA36C2D-4726-925D-E671-CCA7AEC88AA0}|CUDDDisconnectedApp\\CUDDDisconnectedApp.csproj|solutionrelative:cudddisconnectedapp\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\CUDDDisconnectedApp\\Product.cs",
+              "RelativeDocumentMoniker": "CUDDDisconnectedApp\\Product.cs",
+              "ToolTip": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\CUDDDisconnectedApp\\Product.cs",
+              "RelativeToolTip": "CUDDDisconnectedApp\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T16:43:43.673Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\CUDDDisconnectedApp\\Category.cs",
+              "RelativeDocumentMoniker": "CUDDDisconnectedApp\\Category.cs",
+              "ToolTip": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\CUDDDisconnectedApp\\Category.cs",
+              "RelativeToolTip": "CUDDDisconnectedApp\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T16:43:12.121Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\CUDDDisconnectedApp\\Employee.cs",
+              "RelativeDocumentMoniker": "CUDDDisconnectedApp\\Employee.cs",
+              "ToolTip": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\CUDDDisconnectedApp\\Employee.cs",
+              "RelativeToolTip": "CUDDDisconnectedApp\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T16:42:16.545Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\DisconnectedApp\\Program.cs",
+              "RelativeDocumentMoniker": "DisconnectedApp\\Program.cs",
+              "ToolTip": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\DisconnectedApp\\Program.cs",
+              "RelativeToolTip": "DisconnectedApp\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:32:36.67Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\CUDDDisconnectedApp\\Program.cs",
+              "RelativeDocumentMoniker": "CUDDDisconnectedApp\\Program.cs",
+              "ToolTip": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\CUDDDisconnectedApp\\Program.cs",
+              "RelativeToolTip": "CUDDDisconnectedApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:32:33.991Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\CUDDDisconnectedApp\\Customer.cs",
+              "RelativeDocumentMoniker": "CUDDDisconnectedApp\\Customer.cs",
+              "ToolTip": "C:\\Users\\harsh\\Downloads\\Bajaj Assignments\\MVC\\AdoNetExamples\\CUDDDisconnectedApp\\Customer.cs",
+              "RelativeToolTip": "CUDDDisconnectedApp\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:30:20.419Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

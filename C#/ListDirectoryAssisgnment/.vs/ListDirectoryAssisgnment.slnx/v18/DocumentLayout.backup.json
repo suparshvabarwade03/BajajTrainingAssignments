@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\harsh\\Downloads\\Bajaj Training Yojana-20261114T063029Z-1-001\\Bajaj Training Yojana\\Assignment\\ListDirectoryAssisgnment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC715D5-E0C9-44EB-87A0-415DBF615368}|ListDirectoryAssisgnment\\ListDirectoryAssisgnment.csproj|c:\\users\\harsh\\downloads\\bajaj training yojana-20261114t063029z-1-001\\bajaj training yojana\\assignment\\listdirectoryassisgnment\\listdirectoryassisgnment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC715D5-E0C9-44EB-87A0-415DBF615368}|ListDirectoryAssisgnment\\ListDirectoryAssisgnment.csproj|solutionrelative:listdirectoryassisgnment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\Downloads\\Bajaj Training Yojana-20261114T063029Z-1-001\\Bajaj Training Yojana\\Assignment\\ListDirectoryAssisgnment\\ListDirectoryAssisgnment\\Program.cs",
+              "RelativeDocumentMoniker": "ListDirectoryAssisgnment\\Program.cs",
+              "ToolTip": "C:\\Users\\harsh\\Downloads\\Bajaj Training Yojana-20261114T063029Z-1-001\\Bajaj Training Yojana\\Assignment\\ListDirectoryAssisgnment\\ListDirectoryAssisgnment\\Program.cs",
+              "RelativeToolTip": "ListDirectoryAssisgnment\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T14:16:26.871Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

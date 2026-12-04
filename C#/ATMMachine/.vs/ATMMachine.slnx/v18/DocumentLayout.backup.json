@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\presentation\\atmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\presentation\\atmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\business\\services\\atmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\business\\services\\atmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\domain\\delegates\\withdrawalcompletedeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\domain\\delegates\\withdrawalcompletedeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\notification\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\notification\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\domain\\events\\withdrawaleventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\domain\\events\\withdrawaleventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\domain\\entities\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\domain\\entities\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\business\\interfaces\\iatmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\business\\interfaces\\iatmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\notification\\services\\whatsappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\notification\\services\\whatsappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\notification\\services\\smsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\notification\\services\\smsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|c:\\users\\hp\\desktop\\bajaj training yojana\\atmmachine\\atmmachine\\atmmachine.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BEEEB5CD-ABDD-4DC8-BC73-A6178D59527C}|ATMMachine\\ATMMachine.csproj|solutionrelative:atmmachine\\atmmachine.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WithdrawalCompletedEventHandler.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Domain\\Delegates\\WithdrawalCompletedEventHandler.cs",
+              "RelativeDocumentMoniker": "ATMMachine\\Domain\\Delegates\\WithdrawalCompletedEventHandler.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Domain\\Delegates\\WithdrawalCompletedEventHandler.cs",
+              "RelativeToolTip": "ATMMachine\\Domain\\Delegates\\WithdrawalCompletedEventHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:05:08.653Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "ATMMachine\\Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Presentation\\Program.cs",
+              "RelativeToolTip": "ATMMachine\\Presentation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:02:23.183Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ATMService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Business\\Services\\ATMService.cs",
+              "RelativeDocumentMoniker": "ATMMachine\\Business\\Services\\ATMService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Business\\Services\\ATMService.cs",
+              "RelativeToolTip": "ATMMachine\\Business\\Services\\ATMService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAEwDEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:15:03.751Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Domain\\Entities\\BankAccount.cs",
+              "RelativeDocumentMoniker": "ATMMachine\\Domain\\Entities\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Domain\\Entities\\BankAccount.cs",
+              "RelativeToolTip": "ATMMachine\\Domain\\Entities\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:08:54.229Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WithdrawalEventArgs.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Domain\\Events\\WithdrawalEventArgs.cs",
+              "RelativeDocumentMoniker": "ATMMachine\\Domain\\Events\\WithdrawalEventArgs.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Domain\\Events\\WithdrawalEventArgs.cs",
+              "RelativeToolTip": "ATMMachine\\Domain\\Events\\WithdrawalEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:04:00.615Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Notification\\Interfaces\\INotificationService.cs",
+              "RelativeDocumentMoniker": "ATMMachine\\Notification\\Interfaces\\INotificationService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Notification\\Interfaces\\INotificationService.cs",
+              "RelativeToolTip": "ATMMachine\\Notification\\Interfaces\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:15:55.954Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ATMMenu.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Presentation\\ATMMenu.cs",
+              "RelativeDocumentMoniker": "ATMMachine\\Presentation\\ATMMenu.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Presentation\\ATMMenu.cs",
+              "RelativeToolTip": "ATMMachine\\Presentation\\ATMMenu.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwDgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:17:07.529Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IATMService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Business\\Interfaces\\IATMService.cs",
+              "RelativeDocumentMoniker": "ATMMachine\\Business\\Interfaces\\IATMService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Business\\Interfaces\\IATMService.cs",
+              "RelativeToolTip": "ATMMachine\\Business\\Interfaces\\IATMService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:14:08.828Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WhatsAppService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Notification\\Services\\WhatsAppService.cs",
+              "RelativeDocumentMoniker": "ATMMachine\\Notification\\Services\\WhatsAppService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Notification\\Services\\WhatsAppService.cs",
+              "RelativeToolTip": "ATMMachine\\Notification\\Services\\WhatsAppService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:16:44.571Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SMSService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Notification\\Services\\SMSService.cs",
+              "RelativeDocumentMoniker": "ATMMachine\\Notification\\Services\\SMSService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\Notification\\Services\\SMSService.cs",
+              "RelativeToolTip": "ATMMachine\\Notification\\Services\\SMSService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:16:22.119Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ATMMachine",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\ATMMachine.csproj",
+              "RelativeDocumentMoniker": "ATMMachine\\ATMMachine.csproj",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Bajaj Training Yojana\\ATMMachine\\ATMMachine\\ATMMachine.csproj",
+              "RelativeToolTip": "ATMMachine\\ATMMachine.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-12T15:06:13.439Z",
+              "EditorCaption": "",
+              "OwnerCaption": "ATMMachine"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
